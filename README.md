@@ -6,7 +6,7 @@
 
 - **项目名称**：校园场地预约系统（Campus Venue Booking）
 - **使用者**：在校学生（预约场地）、场地管理员（维护场地信息、查看预约情况）
-- **仓库地址**：GitHub `https://github.com/Specter2005/campus-venue-booking` ；Gitee 镜像 `https://gitee.com/<你的Gitee用户名>/campus-venue-booking`（Gitee 导入后替换为实际地址）
+- **仓库地址**：Gitee `https://gitee.com/all-important/campus-venue-booking` ｜ GitHub `https://github.com/Specter2005/campus-venue-booking`
 
 ### 要解决的具体问题
 
